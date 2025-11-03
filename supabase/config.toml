@@ -1,0 +1,4 @@
+project_id = "wxviajnhsiskhqqisnev"
+
+[functions.estimate-issues]
+verify_jwt = false
